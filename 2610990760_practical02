@@ -1,13 +1,10 @@
 #include <stdio.h>      
-/* Program to print "Hello, C!" on the screen.
-   It demonstrates comments, the main() function and basic C syntax. */
+
 int main(void)          
 {
     printf("Hello, C!\n");                       
     printf("Welcome to Structured Programming.\n");
     printf("Name: Pranjali Sharma | Roll No: 2610990760\n");
-    /* The next line is commented out, so the compiler ignores it:
-       printf("This line will never be printed\n");
-    */
+    
     return 0;           
     }
